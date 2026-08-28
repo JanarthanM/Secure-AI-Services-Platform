@@ -92,12 +92,6 @@ http://localhost:8000/docs
 
 ---
 
-## Screenshots
-
-Add screenshots here later.
-
----
-
 ## Future Improvements
 
 - OpenAI Integration
